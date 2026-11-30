@@ -1,0 +1,11 @@
+test_crud (tests.test_system.Tests.test_crud) ... ok
+test_mro (tests.test_system.Tests.test_mro) ... ok
+test_permissions (tests.test_system.Tests.test_permissions) ... ok
+test_validation (tests.test_system.Tests.test_validation) ... ok
+test_workflow (tests.test_system.Tests.test_workflow) ... ok
+test_zero (tests.test_system.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.036s
+
+OK

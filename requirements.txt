@@ -1,0 +1,4 @@
+# Employee Task Management System
+# Python 3.10 or newer required.
+# Uses only the Python standard library.
+# No third-party dependencies required.
